@@ -1,6 +1,6 @@
 cask "vassy" do
-  version "1.5.0"
-  sha256 "1bd99881de2879199323d256c7831bfb2dd8b82a4722052b7f3d5fea6056342c"
+  version "1.6.0"
+  sha256 "7c3d76c53eb4d17c762dcdd606c65e3ccaae87ea7393e4d47b883ebc77a437f2"
 
   url "https://github.com/sukramb/vassy/releases/download/v#{version}/Vassy.zip"
   name "Vassy"
